@@ -1,4 +1,3 @@
-
 {
   "members": [
     {
@@ -15,9 +14,10 @@
       "race": "Tauren",
       "role": "Tank",
       "title": "Main Tank",
-      "specialty": "Protection / PvP Flag Carrier",
+      "specialty": "Protection / Arms DPS / PvP Flag Carrier",
       "featured": true,
-      "armory": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/swaggu-beef/"
+      "armory": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/swaggu-beef/",
+      "secondaryRole": "DPS"
     },
     {
       "name": "Shox Nbox",
@@ -32,56 +32,21 @@
       "role": "DPS"
     },
     {
-      "name": "Belorn Seev",
-      "guildRank": "Officer",
-      "class": "Priest",
-      "role": "Healer",
-      "specialty": "Main Healer"
-    },
-    {
-      "name": "Big Pressure",
-      "guildRank": "Officer",
-      "class": "Mage",
-      "role": "DPS"
-    },
-    {
-      "name": "Liebe Devil",
-      "guildRank": "Officer",
-      "class": "Rogue",
-      "role": "DPS",
-      "armory": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/liebe-devil/"
-    },
-    {
-      "name": "Oz Acho",
-      "guildRank": "Officer",
-      "class": "Mage",
-      "role": "DPS"
-    },
-    {
       "name": "Tyrael Thegreat",
       "guildRank": "Officer",
       "class": "Paladin",
-      "role": "DPS",
-      "specialty": "Retribution"
+      "role": "Tank",
+      "specialty": "Dungeon tank"
     },
-    
-    
-{
-  "name": "Jdawg Jdawgg",
-  "guildRank": "Officer",
-  "class": "Rogue",
-  "role": "DPS",
-  "armory": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/jdawg-jdawgg/"
-}
-,
+    {
+      "name": "Jdawg Jdawgg",
+      "guildRank": "Officer",
+      "class": "Rogue",
+      "role": "DPS",
+      "armory": "https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/jdawg-jdawgg/"
+    },
     {
       "name": "Deadeyee Ranger",
-      "guildRank": "Veteran",
-      "class": "Hunter",
-      "role": "DPS"
-    },
-    {
-      "name": "Ozacho Ozacho",
       "guildRank": "Veteran",
       "class": "Hunter",
       "role": "DPS"

@@ -16,10 +16,12 @@
 
     <!-- Our custom styles -->
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=033">
 
     <!-- Our JavaScript -->
 
+    <script src="guild-data.js?v=033" defer></script>
+    <script src="guild.js?v=033" defer></script>
     <script src="script.js" defer></script>
 
 </head>
@@ -43,15 +45,15 @@
                 <a href="#about">About</a>
                 <a href="#events">Events</a>
                 <a href="roster.html">Roster</a>
-                <a href="#gallery">Gallery</a>
+                <a href="chronicles.html">Chronicles</a>
             </div>
             <div class="nav-utilities">
                 <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Toggle War Drums background music">
                     <span class="sound-toggle-icon" aria-hidden="true">🥁</span>
                     <span class="sound-toggle-text">War Drums: Off</span>
                 </button>
-                <a href="https://discord.gg/TaR9vDCaCD" class="nav-button" target="_blank" rel="noopener noreferrer">
-                    <span class="discord-mark" aria-hidden="true">✦</span> Join Discord <span aria-hidden="true">↗</span>
+                <a href="#community" class="nav-button">
+                    <span class="discord-mark" aria-hidden="true">✦</span> Join Discord <span aria-hidden="true">↓</span>
                 </a>
             </div>
         </nav>
@@ -122,7 +124,7 @@
 
                     <a href="#events" class="button button-primary">
 
-                        Upcoming Events
+                        Guild Events
 
                     </a>
 
@@ -360,35 +362,17 @@
                 <p class="eyebrow">GUILD OPERATIONS</p>
                 <h2>Guild Events</h2>
                 <div class="heading-line"></div>
-                <p>New adventures ahead. Rally your allies, build our ranks, and bring glory to the Horde!</p>
+                <p>Looking for a group? Bring your level, your role and a destination.</p>
             </div>
 
             <div class="events-grid">
-                <!-- This weekend: planned guild outing -->
                 <article class="event-card featured-event">
-                    <div class="event-image">
-                        <span class="event-tag">THIS WEEKEND · PLANNED</span>
-                        <span class="event-symbol" aria-hidden="true">⚔</span>
-                    </div>
+                    <div class="event-image"><span class="event-tag">OPEN GROUPS</span></div>
                     <div class="event-details">
-                        <p class="event-date">NOVEMBER 21–22, 2026 · TIME TBD</p>
-                        <h3>Stranglethorn Vale PvP Weekend</h3>
-                        <p>
-                            Gotei Thirteen is heading into Stranglethorn Vale for some
-                            open-world Horde PvP! Bring your friends, group up with guildmates,
-                            and see what trouble we can find in STV.
-                        </p>
-                        <p>
-                            <strong>Possible bonus objective:</strong> a run at the Gurubashi Arena
-                            chest, if enough members are interested and the timing works out.
-                            The chest attempt isn't guaranteed.
-                        </p>
-                        <div class="event-info">
-                            <span>⚔ STV World PvP</span>
-                            <span>◆ Guild Groups</span>
-                            <span>★ Possible Arena Chest</span>
-                        </div>
-                        <span class="event-status">Planning · Details in Discord</span>
+                        <p class="event-date">ALL LEVELS WELCOME</p>
+                        <h3>Find a party</h3>
+                        <p class="outing">Need a healer for Maraudon or backup in Stranglethorn? Post your level, role and destination in Discord.</p>
+                        <a class="event-status" href="#community">Meet up on Discord ↓</a>
                     </div>
                 </article>
 
@@ -396,22 +380,25 @@
                 <article class="event-card future-event recruitment-event">
                     <div class="future-event-content">
                         <span class="future-icon" aria-hidden="true">✦</span>
-                        <p class="event-date">OFFICERS &amp; VETERANS</p>
-                        <h3>Build Our Ranks</h3>
-                        <p>
-                            Calling on our Officers and Veterans: let's work together
-                            to welcome new faces, recruit more Horde members, and help
-                            them find their place in Gotei Thirteen.
-                        </p>
-                        <div class="event-info">
-                            <span>◆ Officer &amp; Veteran Focus</span>
-                            <span>⚔ Recruitment</span>
-                        </div>
-                        <span class="event-status">Ongoing Guild Goal</span>
+                        <p class="event-date">RECRUITMENT</p>
+                        <h3>Join the Thirteen</h3>
+                        <p>New to the Horde or back after a break? Tell an officer what you play and when you’re usually online. We’ll help you find a group.</p>
+                        <div class="event-info" id="roles"></div>
+                        <a class="event-status" href="#community">Ask about openings ↓</a>
                     </div>
                 </article>
             </div>
 
+            <aside class="road" aria-labelledby="road-heading">
+                <p class="eyebrow">GUILD PROGRESSION</p>
+                <h3 id="road-heading">The road to 60</h3>
+                <ol>
+                    <li><small>01 ◆ Level together</small><p>Share your zone and level in guild chat to find a questing partner or get help with an elite.</p></li>
+                    <li><small>02 ◆ Dungeon groups</small><p>Working on gear for level 60? Set up a Blackrock Depths run and let guildmates know which bosses you need.</p></li>
+                    <li><small>03 ◆ Raid plans</small><p>Interested in raiding at 60? Share your class, preferred role and available nights in <a href="#community">Discord</a>.</p></li>
+                </ol>
+            </aside>
+            <div id="past"></div>
             <!-- Past event: keep the appreciation, not an outdated featured card -->
             <details class="event-archive">
                 <summary>Past event · November 13–15 PvP Weekend <span aria-hidden="true">+</span></summary>
@@ -425,68 +412,6 @@
                     </p>
                 </div>
             </details>
-        </section>
-
-        <!-- =========================
-
-             SCREENSHOT GALLERY
-
-        ========================== -->
-
-        <section id="gallery" class="section gallery-section">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">HALL OF MEMORIES</p>
-
-                <h2>Guild Gallery</h2>
-
-                <div class="heading-line"></div>
-
-                <p>
-
-                    Every victory has a story.
-
-                    These are the moments worth remembering.
-
-                </p>
-
-            </div>
-
-            <div class="gallery-grid">
-
-                <div class="gallery-item">
-
-                    <div class="gallery-placeholder">⚔</div>
-
-                    <h3>Battleground Victories</h3>
-
-                    <p>Our finest PvP moments.</p>
-
-                </div>
-
-                <div class="gallery-item">
-
-                    <div class="gallery-placeholder">◆</div>
-
-                    <h3>Guild Adventures</h3>
-
-                    <p>Dungeons, exploration, and teamwork.</p>
-
-                </div>
-
-                <div class="gallery-item">
-
-                    <div class="gallery-placeholder">✦</div>
-
-                    <h3>Community Memories</h3>
-
-                    <p>The moments between adventures.</p>
-
-                </div>
-
-            </div>
-
         </section>
 
         <!-- =========================
@@ -521,12 +446,13 @@
 
                 </div>
 
-                <p class="community-note">
-
-                    Find our members in-game to learn more.
-
-                </p>
-
+                <div class="invite">
+                    <a class="button button-primary" id="join" href="https://discord.gg/TaR9vDCaCD" target="_blank" rel="noopener">Join Discord ↗</a>
+                    <button id="copy">Copy invite</button>
+                </div>
+                <input readonly aria-label="Discord invite" id="invite-url">
+                <p id="feedback" role="status"></p>
+                <p>Having trouble? In Discord, select <strong>+ → Join a Server</strong> and paste the invite above.</p>
             </div>
 
         </section>
@@ -559,7 +485,7 @@
 
             <a href="roster.html">Roster</a>
 
-            <a href="#gallery">Gallery</a>
+            <a href="chronicles.html">Chronicles</a>
 
         </div>
 

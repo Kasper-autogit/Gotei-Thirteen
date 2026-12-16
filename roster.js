@@ -203,7 +203,7 @@ function render() {
 
     const matchesRole =
       role === "All" ||
-      m.role === role ||
+      m.role === role || m.secondaryRole === role ||
       (
         m.role === "Flexible" &&
         (role === "Tank" || role === "DPS")

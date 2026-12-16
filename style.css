@@ -1418,3 +1418,77 @@ p {
     .sound-toggle { transition:none; }
     .sound-toggle:hover { transform:none; }
 }
+
+/* Guild events and memories */
+#events [hidden] {display:none}
+.featured-event .event-image {
+    background:linear-gradient(90deg,#0c070956,transparent),url("assets/memories/harbor.webp") center 58%/cover;
+}
+.event-tag.live {background:#176446}
+#memories {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#memories button,#viewer,#viewer button,#copy {
+    color:#f7ebd8;background:#151216;border:1px solid #584037;
+}
+#memories button,#viewer button,#copy {cursor:pointer;font:inherit}
+#memories button {text-align:left;padding:0 0 22px;overflow:hidden}
+#memories img {width:100%;aspect-ratio:2;object-fit:cover;display:block}
+#memories small,#memories strong {display:block;margin:0 18px}
+#memories small {margin-top:19px;color:var(--gold);text-transform:uppercase;font-size:11px;letter-spacing:1px}
+#memories strong {font:600 18px/1.45 Cinzel,Georgia,serif;margin-top:7px}
+#memories button:hover,#viewer button:hover,#copy:hover {border-color:var(--gold);background:#25191a}
+#viewer {margin:auto;padding:0;width:min(96vw,1650px);max-height:96dvh}
+#viewer::backdrop {background:#050407ed}
+#viewer img {display:block;width:100%;max-height:70dvh;object-fit:contain;background:black}
+.viewer-tools,.invite {display:flex;align-items:center;gap:12px;justify-content:center;padding:12px}
+.viewer-tools {font-size:14px;justify-content:start}
+#viewer button,#copy {padding:10px 15px;min-height:44px}
+#dismiss,#viewer a {margin-left:auto;white-space:nowrap;color:var(--gold)}
+body:has(#viewer[open]) {overflow:hidden}
+.invite {flex-wrap:wrap}
+#invite-url {color:var(--gold);width:100%;background:none;border:none;font:16px/2 monospace;text-align:center}
+#feedback {min-height:26px}
+@media(max-width:1000px){#memories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#memories{grid-template-columns:1fr}.viewer-tools{gap:6px;font-size:12px}}
+
+/* Chapter feature and progression */
+.road,.journal {border:1px solid var(--border);background:linear-gradient(115deg,#1e1416,#121014)}
+.road {margin-top:24px;padding:clamp(22px,4vw,48px)}
+.road h3,.journal h2 {font-size:clamp(26px,3vw,40px);margin:12px 0 22px}
+.road ol {display:grid;grid-template-columns:repeat(3,1fr);gap:26px;list-style:none;padding:0}
+.road li {border-top:1px solid #654533;padding-top:18px}
+.road small,.road a,.journal strong,#inspect {color:var(--gold)}
+.road small {text-transform:uppercase;letter-spacing:1.4px;font-weight:bold}
+.road li p,.journal div p:not(.eyebrow) {line-height:1.7;margin-top:12px;color:#dbd3cb}
+.journal {display:grid;grid-template-columns:1.2fr 1fr;align-items:center;margin-bottom:80px}
+.journal div {padding:clamp(22px,3vw,46px)}
+.journal button {background:none;border:none;cursor:pointer;font:inherit}
+#loot {display:block;width:100%;padding:0;cursor:zoom-in}
+#loot img {display:block;width:100%;height:auto}
+#inspect {margin-top:16px;border-bottom:1px solid;padding:8px 0}
+#inspect:hover,.road a:hover {color:white}
+@media(max-width:850px){.road ol,.journal{grid-template-columns:1fr}.journal{margin-bottom:56px}}
+#events a.event-status {display:inline-block;color:#f2cf8f;border-color:#966a37;margin-top:18px} #events a.event-status:hover {background:#39291c;color:white}
+
+/* Guild Chronicles */
+.chronicle-title {
+    text-align:center;
+    padding:clamp(40px,6vw,88px) 16px;
+    background:linear-gradient(#0a070ab8,#0a070af2),url("assets/memories/harbor.webp") center 56%/cover;
+    border-bottom:1px solid var(--border);
+}
+.chronicle-title h1 {font-size:clamp(32px,5vw,68px);margin:12px 0;line-height:1.2}
+.chronicle-title > p:last-child {color:#eadac5}
+.chronicles #gallery {padding-block:55px 38px;border:none}
+.chronicles .section-heading {margin-bottom:34px}
+.chronicles .journal {margin:60px 0 26px}
+.share-note {text-align:center;font-size:14px;line-height:1.7;color:#d5cac1;padding:0 16px}
+.share-note a {color:#f1cc8e;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1240px){html{scroll-padding-top:145px}}
+@media(max-width:620px){
+    html{scroll-padding-top:185px}
+    .navbar .nav-links {gap:0;padding:3px;justify-content:space-evenly}
+    .navbar .nav-links a {padding:6px clamp(3px,1.35vw,8px);font-size:clamp(10px,2.9vw,12px)}
+    .navbar .guild-logo {margin-inline:auto}
+    .chronicles .journal {margin-top:36px}
+    .chronicles .section-heading h2 {font-size:26px}
+}

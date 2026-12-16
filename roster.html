@@ -14,13 +14,14 @@
     >
 
     <!-- SHARED WEBSITE STYLES -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=033">
 
     <!-- ROSTER-SPECIFIC STYLES -->
     <link rel="stylesheet" href="roster.css">
 
     <!-- INTERACTIVE ROSTER -->
-    <script src="roster.js" defer></script>
+    <script src="roster.js?v=032" defer></script>
+    <script src="script.js" defer></script>
 </head>
 
 <body class="roster-page">
@@ -40,18 +41,22 @@
                 <a href="index.html#about">About</a>
                 <a href="index.html#events">Events</a>
                 <a href="roster.html" aria-current="page">Roster</a>
-                <a href="index.html#gallery">Gallery</a>
+                <a href="chronicles.html">Chronicles</a>
             </div>
-            <a href="https://discord.gg/TaR9vDCaCD" class="nav-button" target="_blank" rel="noopener noreferrer">
-                <span class="discord-mark" aria-hidden="true">✦</span> Join Discord <span aria-hidden="true">↗</span>
-            </a>
+            <div class="nav-utilities">
+                <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Toggle War Drums background music">
+                    <span class="sound-toggle-icon" aria-hidden="true">🥁</span>
+                    <span class="sound-toggle-text">War Drums: Off</span>
+                </button>
+                <a href="index.html#community" class="nav-button">
+                    <span class="discord-mark" aria-hidden="true">✦</span> Join Discord <span aria-hidden="true">↓</span>
+                </a>
+            </div>
         </nav>
     </header>
-
-
-    <!-- =====================================
-         MAIN CONTENT
-    ====================================== -->
+    <audio id="war-drums-audio" loop preload="none">
+        <source src="assets/audio/war-drums-amaksi.mp3" type="audio/mpeg">
+    </audio>
 
     <main>
 

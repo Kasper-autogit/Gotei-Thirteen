@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guild Chronicles | Gotei Thirteen</title>
+
+    <meta name="description"
+
+          content="Stories and screenshots from the members of Gotei Thirteen on WoW Forever.">
+
+    <!-- Our custom styles -->
+
+    <link rel="stylesheet" href="style.css?v=033">
+
+    <!-- Our JavaScript -->
+
+    <script src="guild-data.js?v=033" defer></script>
+    <script src="guild.js?v=033" defer></script>
+    <script src="script.js" defer></script>
+
+</head>
+
+<body class="chronicles">
+
+    <!-- =========================
+
+         NAVIGATION
+
+    ========================== -->
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html#home" class="guild-logo" aria-label="Gotei Thirteen home">
+                <span class="logo-emblem" aria-hidden="true"><span class="logo-symbol">十三</span></span>
+                <span class="guild-wordmark"><span>GOTEI <strong>THIRTEEN</strong></span><small>HORDE · US PVP</small></span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#events">Events</a>
+                <a href="roster.html">Roster</a>
+                <a href="chronicles.html" aria-current="page">Chronicles</a>
+            </div>
+            <div class="nav-utilities">
+                <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Toggle War Drums background music">
+                    <span class="sound-toggle-icon" aria-hidden="true">🥁</span>
+                    <span class="sound-toggle-text">War Drums: Off</span>
+                </button>
+                <a href="index.html#community" class="nav-button">
+                    <span class="discord-mark" aria-hidden="true">✦</span> Join Discord <span aria-hidden="true">↓</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <audio id="war-drums-audio" loop preload="none">
+        <source src="assets/audio/war-drums-amaksi.mp3" type="audio/mpeg">
+    </audio>
+
+    <main>
+        <div class="chronicle-title">
+            <p class="eyebrow">GOTEI THIRTEEN &nbsp; ◆ &nbsp; WOW FOREVER</p>
+            <h1>Guild Chronicles</h1>
+            <p>Stories from the members of Gotei Thirteen</p>
+        </div>
+        <section id="gallery" class="section gallery-section">
+            <div class="section-heading">
+
+                <p class="eyebrow">CHAPTER 01</p>
+
+                <h2>Swaggu Beef &amp; Tyrael</h2>
+
+                <div class="heading-line"></div>
+
+                <p>
+
+                    A Tauren warrior and an Undead paladin set out to explore Azeroth.
+                    Somewhere between the docks of Booty Bay and the depths of Maraudon,
+                    Tyrael finally learned how to bring Swaggu Beef back to life.
+
+                </p>
+
+            </div>
+
+            <div id="memories"></div>
+            <article class="journal">
+                <button id="loot" aria-label="Enlarge the Alterac Valley cloak comparison">
+                    <img loading="lazy" src="assets/memories/av-roll.webp" width="1133" height="709" alt="Swaggu compares the High Councillor’s Cloak of Strength with his equipped Cloak of the Tidemistress">
+                </button>
+                <div>
+                    <p class="eyebrow">CHAPTER 02</p>
+                    <h2>A perfect roll</h2>
+                    <p>Tyrael asked what the odds were of winning a roll in Alterac Valley. Swaggu figured about one in forty.</p>
+                    <p>Then he rolled <strong>100</strong> and walked away with the High Councillor’s Cloak of Strength.</p>
+                    <button id="inspect">Inspect the loot ↗</button>
+                </div>
+            </article>
+
+            <dialog id="viewer" aria-label="Swaggu Beef and Tyrael across Azeroth">
+                <div class="viewer-tools">
+                    <button id="prev" aria-label="Previous memory">←</button>
+                    <span id="position"></span>
+                    <button id="next" aria-label="Next memory">→</button>
+                    <button id="dismiss">Close ×</button>
+                </div>
+                <img alt="">
+                <div class="viewer-tools">
+                    <span id="caption" aria-live="polite"></span>
+                    <a target="_blank" rel="noopener">Full size ↗</a>
+                </div>
+            </dialog>
+            <p class="share-note"><strong>Got a screenshot you’d like to see here?</strong> Post it in <a href="index.html#community">our Discord</a> for a chance to be featured.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+
+        <div class="footer-brand">
+
+            <span class="logo-symbol">十三</span>
+
+            <h3>GOTEI THIRTEEN</h3>
+
+            <p>United Under the Horde Banner</p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html#home">Home</a>
+
+            <a href="index.html#events">Events</a>
+
+            <a href="roster.html">Roster</a>
+
+            <a href="chronicles.html">Chronicles</a>
+
+        </div>
+
+        <p class="footer-disclaimer">
+
+            Unofficial World of Warcraft fan guild website.
+
+            Not affiliated with Blizzard Entertainment.
+
+        </p>
+
+        <p class="copyright">
+
+            &copy; <span id="current-year">2026</span>
+
+            Gotei Thirteen.
+
+            Built by the guild, for the guild.
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
